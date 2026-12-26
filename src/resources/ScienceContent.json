@@ -1,0 +1,546 @@
+{
+  "medicine": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Perfil del Ingresante",
+        "content": "El estudiante admitido en Medicina muestra habilidades de comunicación efectiva, razonamiento lógico, empatía y respeto por los demás, además de tener un sólido conocimiento en matemáticas, química y biología, y un compromiso con el servicio a la sociedad a través de la medicina y la salud pública."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado de Medicina promueve la salud, previene, diagnostica y trata enfermedades, aborda la salud de comunidades, toma decisiones éticas, aprende de forma autónoma, y contribuye al conocimiento a través de la investigación."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "¡Sí, ESTUDIA MEDICINA!",
+        "videoUrl": "https://www.youtube.com/watch?v=LPmg0BchOqI",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Qué significa estudiar medicina humana",
+        "videoUrl": "https://www.youtube.com/watch?v=rX7b5iYWZyQ",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "50 VERDADES DE ESTUDIAR MEDICINA",
+        "videoUrl": "https://www.youtube.com/watch?v=IQLsG1OW7A0",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "Funciones principales de un 👨‍⚕👩‍⚕",
+        "imageUrl": "https://i.ibb.co/7gG2qpk/38.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Día de la Medicina Peruana",
+        "imageUrl": "https://unjfsc.edu.pe/wp-content/uploads/2022/05/244685852_4704250949594537_7272099644316114613_n.jpg",
+        "description": "El 5 de octubre celebramos el Día de la Medicina Peruana en honor a la muerte de Daniel Alcides Carrión, estudiante de medicina que se inoculó el virus de la verruga peruana para analizar su evolución y sus síntomas, debido a esto es reconocido como mártir y héroe nacional."
+      },
+      {
+        "id": 3,
+        "title": "Datos curiosos: Lengua",
+        "imageUrl": "https://i.ibb.co/XyZBk9r/39.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "Datos curiosos: Vasos Sanguíneos",
+        "imageUrl": "https://i.pinimg.com/originals/9f/57/3a/9f573a8ba4ae2bcdb94be37c518577d7.png",
+        "description": "Por cada nuevo kilogramo de grasa o músculo el cuerpo crea 10 kilómetros de nuevos vasos sanguíneos."
+      },
+      {
+        "id": 5,
+        "title": "Datos curiosos: Músculos",
+        "imageUrl": "https://i.ibb.co/JWLgjLQ/40.png",
+        "description": "¿Conocías este dato interesante?"
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Dra. Ana María Cuervo",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Ana_Maria_Cuervo.jpg/330px-Ana_Maria_Cuervo.jpg",
+        "description": "Es una médica española que ha sido reconocida por su trabajo en el campo de la biología celular y la enfermedad de Alzheimer. Es considerada una experta en el campo de la autofagia, el proceso por el cual las células reciclan sus residuos. Es también una experta en la biología molecular del envejecimiento. El trabajo de su grupo ha sido reconocido con más de 20 premios de prestigio internacional como Benson Award, Keith Porter Fellow, Nathan Shock Memorial Lecture Award, Vincent Cristofalo Award in Aging, Bennett J. Cohen award en biología básica del envejecimiento, Marshall Horwitz Prize por excelencia en investigación, y el Saul Korey Prize in Translational in Medicine Science. Dr. Cuervo ha impartido conferencia de prestigio tales como la SEBBM L’Oreal-UNESCO for Women in Science"
+      },
+      {
+        "id": 2,
+        "name": "Dra. Patricia García Funegra",
+        "photo": "https://enlace.redcameral.org/images/stories/flexicontent/l_patricia%20garcia_dh.jpg",
+        "description": "Es una médica peruana que ha sido reconocida por su trabajo en salud pública y epidemiología. La Dra. Patricia García Funegra, docente de la FASPA, ganó el Premio a la Producción Científica Scopus Concytec 2022 en la categoría “Mujeres en la Ciencia», organizado por CONCYTEC y Editorial Elsevier.Doctora en Medicina de la Universidad de Washington-Seattle, EE.UU. Magíster en Salud Pública de la Universidad de Washington-Seattle, EE.UU. Especialidad en ETS y SIDA, Center for AIDS and STD (WHO Collaborating Center Universidad de Washington). Médico Cirujano de la Universidad Peruana Cayetano Heredia.  Médico internista de la Universidad de Miami, Florida, EE.UU. Médico Infectólogo, de la Universidad de Washington, EEUU. Ex Ministra de Salud del Perú durante el periodo de gobierno presidencial de Pedro Pablo Kuczynski (2016-2017)"
+      },
+      {
+        "id": 3,
+        "name": "Dra. María Isabel Rodríguez",
+        "photo": "https://1.bp.blogspot.com/-ZNItUDQXw_w/XcH2wgIfCBI/AAAAAAAA19Y/ThyMiiZL5qwuZiw3dXgRhruKBzTkQSL9QCLcBGAsYHQ/s1600/maria%2Bisabel%2Bel%2Bsalvador.JPG",
+        "description": "Es una médica salvadoreña que se desempeñó como Ministra de Salud de El Salvador entre 2004 y 2009. Durante su gestión, implementó políticas públicas para mejorar la salud de la población, especialmente en áreas rurales y marginadas. La Dra. María Isabel Rodríguez ganó el Premio al Mérito en Salud Pública. Escuela Nacional de Salud Pública e Instituto Nacional de Salud Pública y Premio “Trabajador por la Paz” otorgado por la Asociación para la Resolución de Conflictos y la Cooperación (ARCO), febrero de 2004."
+      }
+    ]
+  },
+  "biology": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Perfil del ingresante",
+        "content": "El estudiante de Biología es curioso, apasionado por la resolución de problemas biológicos, empático y orientado al servicio, con conocimientos en ciencias naturales y exactas para la carrera."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado en Biología estará listo para trabajar en laboratorios de investigación, colaborar en equipos de salud pública, llevar a cabo proyectos de investigación, actuar éticamente en su profesión y continuar su desarrollo profesional en equipos interprofesionales."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "Magdalena Pavlich: La biología es la mejor carrera del mundo",
+        "videoUrl": "https://www.youtube.com/watch?v=0LFpcvxocGI",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Cómo es estudiar Biología 👩‍🔬 - Mi experiencia, tips, etc",
+        "videoUrl": "https://www.youtube.com/watch?v=hkpRJAA2iFg",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "ESTUDIAR BIOLOGÍA 🌱 50 VERDADES DE ESTUDIAR LIC. EN BIOLOGÍA",
+        "videoUrl": "https://www.youtube.com/watch?v=lK7KMeXJEeA",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "La importancia de la Biología: Ambiente",
+        "imageUrl": "https://i.ibb.co/f8QvbZw/41.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "La importancia de la Biología: Contaminación",
+        "imageUrl": "https://i.ibb.co/mBR33pw/42.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "La importancia de la Biología: Cambio Climático",
+        "imageUrl": "",
+        "description": "https://i.ibb.co/TBpFP8f/43.png"
+      },
+      {
+        "id": 4,
+        "title": "Razones para estudiar la Carrera de Biología",
+        "imageUrl": "https://i.ibb.co/cL5TtxL/44.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "Razones para estudiar la Carrera de Biología",
+        "imageUrl": "https://i.ibb.co/bWLBY1z/45.png",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "title": "Razones para estudiar la Carrera de Biología",
+        "imageUrl": "https://i.ibb.co/K69ZRW7/46.png",
+        "description": ""
+      },
+      {
+        "id": 7,
+        "title": "Razones para estudiar la Carrera de Biología",
+        "imageUrl": "https://i.ibb.co/g7x0FK1/47.png",
+        "description": ""
+      },
+      {
+        "id": 8,
+        "title": "Día del Biólogo Peruano",
+        "imageUrl": "https://i.ibb.co/VgcW6sW/48.png",
+        "description": "Día del Biólogo Peruano, saludamos a todos los especialistas en biología del país y destacamos su comprometida labor cuidando la salud de nuestra población."
+      },
+      {
+        "id": 9,
+        "title": "Datos curiosos: Cromosomas",
+        "imageUrl": "https://i.ibb.co/k2xtHdb/49.png",
+        "description": "¿Conocías este dato curioso?"
+      },
+      {
+        "id": 10,
+        "title": "Datos curiosos: ADN",
+        "imageUrl": "https://i.ibb.co/XbG6C5G/50.png",
+        "description": ""
+      },
+      {
+        "id": 11,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/LC7wv4f/51.png",
+        "description": ""
+      },
+      {
+        "id": 12,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/tq738HF/52.png",
+        "description": ""
+      },
+      {
+        "id": 13,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/xfdp2VC/53.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Dra. Susana López Charreton",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Susana_L%C3%B3pez_Charret%C3%B3n_%28cropped%29.jpg/330px-Susana_L%C3%B3pez_Charret%C3%B3n_%28cropped%29.jpg",
+        "description": "Es una bióloga argentina que ha sido reconocida por su trabajo en el campo de la biología molecular y celular. En 2012, ganó el Premios L'Oréal-UNESCO a Mujeres en Ciencia por la identificación del mecanismo de enfermedad del rotavirus que causa la muerte de 600,000 niños cada año. Ese mismo año, la Dra. López Charretón fue galardonada con la medalla Omecihuatl InMujeres. En el 2013, la Dra. López Charretón recibió el Premio Universidad Nacional de la academia de investigación científica en el área de ciencias naturales."
+      },
+      {
+        "id": 2,
+        "name": "Dra. María Elena Álvarez-Buylla",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Mar%C3%ADa_Elena_%C3%81lvarez-Buylla_%28cropped%29.jpg",
+        "description": "Es una bióloga mexicana que ha sido reconocida por su trabajo en el campo de la biología evolutiva y la conservación de la biodiversidad. En 2017 recibió el Premio Nacional de Ciencias y Artes por parte de Enrique Peña Nieto, en la categoría de ciencias físico-matemáticas y naturales. En el 2016 recibió el Premio Nacional a la Investigación Científico-Tecnológica de la Universidad Autónoma de San Luis Potosí. En el 2008 fue galardonada con el Premio Heberto Castillo de la Ciudad de México en la categoría Salud y Medio Ambiente —con la medalla que lleva el nombre de “Blanca Elena Jiménez Cisneros”—, por sus estudios en la conservación de la biodiversidad de México, con énfasis en el maíz, así como por sus investigaciones con comunidades rurales en el manejo integral de su flora."
+      },
+      {
+        "id": 6,
+        "name": "Dra. Ana María Rey",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Ana_Maria_Rey_among_2014_PECASE_winners.jpg/330px-Ana_Maria_Rey_among_2014_PECASE_winners.jpg",
+        "description": "Es una física y bióloga colombiana que ha sido reconocida por su trabajo en el campo de la física atómica y molecular. Reconocida por su investigación en átomos ultrafríos, le fue otorgado el premio Genius en el 2013 por parte de la Fundación MacArthur1 y el premio Maria Goeppert-Mayer de la American Physical Society. En el año 2019 recibió el premio Blavatnik para Jóvenes Científicos y en el año 2015 recibió el premio APS Fellow de la American Physical Society, entre muchos más"
+      }
+    ]
+  },
+  "chemistry": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Perfil del ingresante",
+        "content": "Los estudiantes de Química Industrial son perseverantes, observadores, poseen conocimientos en diversas áreas y están interesados en la transformación de recursos naturales en productos industriales con creatividad."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "Tiene la capacidad de diseñar, investigar, producir, innovar y comercializar productos en procesos industriales, con creatividad y mentalidad emprendedora, priorizando la satisfacción del cliente y la responsabilidad social."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "¿Quieres estudiar Ingeniería Química Industrial?",
+        "videoUrl": "https://www.youtube.com/watch?v=Y72wrgCmHSY",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "AEQIBI-Química Industrial",
+        "videoUrl": "https://www.youtube.com/watch?v=lAd9N80hT0M",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "ESPECIALIDAD DE QUÍMICA INDUSTRIAL",
+        "videoUrl": "https://www.youtube.com/watch?v=_eoRh0Vbi2s",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/Dz71rTR/54.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/4jxHwKH/55.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/r3wTv7m/56.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/mGNZ4ry/57.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/4Ksy67d/58.png",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/2vnv6pN/59.png",
+        "description": ""
+      },
+      {
+        "id": 7,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/cD2c6H8/60.png",
+        "description": ""
+      },
+      {
+        "id": 8,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/qmPXNfD/61.png",
+        "description": ""
+      },
+      {
+        "id": 9,
+        "title": "El compromiso de la Industria Química con la Seguridad en 10 DATOS",
+        "imageUrl": "https://i.ibb.co/XpNv240/62.png",
+        "description": ""
+      },
+      {
+        "id": 10,
+        "title": "Dá del Trabajador en la Industria Química",
+        "imageUrl": "https://i.ibb.co/8zYnbJG/63.png",
+        "description": "Día del Trabajador de la Industria Química. Agradecemos y felicitamos a todos los que se dedican o están involucrados en esta industria."
+      },
+      {
+        "id": 11,
+        "title": "Datos Curiosos: ¿Cuántos elementos existen?",
+        "imageUrl": "https://i.ibb.co/Qr3fV0t/64.png",
+        "description": ""
+      },
+      {
+        "id": 12,
+        "title": "Datos Curiosos: Consejos Prácticos",
+        "imageUrl": "https://i.ibb.co/LzJsBV8/65.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Dra. Frances Arnold",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Francesarnoldwiki2012.png/330px-Francesarnoldwiki2012.png",
+        "description": "Es una científica e ingeniera química estadounidense. Fue laureada con el Premio Nobel de Química en 2018 junto a George P. Smith y Gregory Winter.1​ Es pionera en la investigación de métodos de evolución dirigida para crear sistemas biológicos útiles, incluyendo enzimas, rutas metabólicas, circuitos de regulación genética y los organismos con evolución dirigida."
+      },
+      {
+        "id": 2,
+        "name": "Dra. Esther Takeuchi",
+        "photo": "https://national-energystorage-summit.lbl.gov/wp-content/uploads/sites/20/2022/01/EstherTakeuchi.jpg",
+        "description": "es una científica de materiales e ingeniera química estadounidense, que trabaja en sistemas almacenamiento de energía para dispositivos biomédicos. También es una profesora distinguida en la Universidad de Stony Brook y científica jefa en el Laboratorio Nacional de Brookhaven. Tiene más de 145 patentes en los Estados Unidos."
+      },
+      {
+        "id": 3,
+        "name": "Dra. María del Pilar Noriega",
+        "photo": "https://escuelaing.s3.amazonaws.com/production/images/Foto-Maria-del-Pilar-Noriega-Escob.2e16d0ba.fill-440x440.jpg?AWSAccessKeyId=AKIAWFY3NGTFD5OU3IGB&Signature=xxDo7Mq4wBwajbn8mPPiEFS9Zg0%3D&Expires=1699752775",
+        "description": "Doctora en Ingeniería Mecánica (PhD) de la Universidad de Wisconsin-Madison, Estados Unidos, 2001. Posee dos posgrados, en química de la Universidad Técnica de Dresde, Alemania y en extrusión del Instituto de la Tecnología del Plástico (IKT) de la Universidad de Stuttgart, Alemania. Ingeniera Química de la Universidad Pontificia Bolivariana (UPB) de Medellín."
+      }
+    ]
+  },
+  "microParasi": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Acerca de la carrera",
+        "content": "Los estudiantes de Microbiología y Parasitología son analíticos, comprometidos con la investigación, trabajan bien en equipo y muestran un alto sentido de ética y servicio."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado de Microbiología y Parasitología comprende los procesos que afectan la salud y la inmunología, genera información científica, comunica resultados de investigaciones y aplica innovaciones en microbiología y parasitología trabajando en equipos multidisciplinarios."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "MICROBIOLOGÍA Y PARASITOLOGÍA",
+        "videoUrl": "https://www.youtube.com/watch?v=aiwJwSMlYJs",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "MICROBIOLOGÍA: Una carrera profesional con espíritu científico y aplicación en los procesos industriales",
+        "videoUrl": "https://www.youtube.com/watch?v=SRR-HqhSLvU",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "MICROBIOLOGIA Y PARASITOLOGIA - Ciencias Basicas",
+        "videoUrl": "https://www.youtube.com/watch?v=YMn1wqZc5VE",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "¿Conoces la importancia de la Parasitología?",
+        "imageUrl": "https://i.ibb.co/2sFYbXp/66.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "¿Conoces la importancia de la Parasitología?",
+        "imageUrl": "https://i.ibb.co/xScHDtD/67.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "¿Conoces la importancia de la Parasitología?",
+        "imageUrl": "https://i.ibb.co/cTRyfvT/68.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "¿Conoces la importancia de la Parasitología?",
+        "imageUrl": "https://i.ibb.co/SfGfwX4/69.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "Virus, Bacterias, Hongos y Parásitos",
+        "imageUrl": "https://i.ibb.co/3r4MLcv/70.png",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "title": "17 de noviembre - Día del Microbiólogo 🔬💙🧫",
+        "imageUrl": "https://i.ibb.co/vm6dZGs/71.png",
+        "description": "La Microbiología permite conocer el mundo de los microorganismos, entender su importancia y aprovechar la diversidad de sus funciones para mejorar la calidad de vida del hombre. 👌🏼🔬"
+      },
+      {
+        "id": 7,
+        "title": "¿Sabías que...?",
+        "imageUrl": "https://i.ibb.co/TTq8rws/72.png",
+        "description": ""
+      },
+      {
+        "id": 8,
+        "title": "¿Sabías que...?🔬",
+        "imageUrl": "https://i.ibb.co/VmxKJft/73.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 10,
+        "name": "Dra. Rita Colwell",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/0/06/Rita_Colwell.jpg",
+        "description": "La Dra. Rita Colwell es una microbióloga estadounidense conocida por su trabajo en la ecología microbiana, especialmente en la epidemiología de enfermedades transmitidas por el agua. Colwell ha realizado numerosos estudios de prevención de enfermedades infecciosas relacionadas con el agua. Ha recibido numerosos premios y reconocimientos, incluyendo la Medalla Nacional de Ciencias de los Estados Unidos."
+      },
+      {
+        "id": 11,
+        "name": "María del Carmen Maroto Vela",
+        "photo": "https://mujeresconciencia.com/app/uploads/2017/07/maroto.jpg",
+        "description": "Es una médica española conocida por sus investigaciones en microbiología y parasitología. Ha investigado en hepatitis A y B, interacciones virales, replicación y transmisión del virus de la hepatitis B y C, cuantificación de la carga viral, aplicación de las técnicas de biología molecular en diferentes virus y estudios de resistencia a antirretrovirus mediante métodos de secuenciación. Es miembro de número de la Real Academia Nacional de Medicina, ha recibido numerosos galardones por todas sus aportaciones."
+      },
+      {
+        "id": 12,
+        "name": "Odile Bain",
+        "photo": "https://mujeresconciencia.com/app/uploads/2017/04/odile.jpg",
+        "description": "La parasitóloga Odile Bain (1939-2012) nació un 28 de abril. Trabajó la mayor parte de su carrera en el Museo Nacional de Historia Natural de Francia. Fue una experta en sistemática y biología de las filarias. Describió diferentes especies nuevas de especies de estos nematodos en mamíferos, reptiles y batracios. Publicó más de trescientos cincuenta artículos y fue merecedora de numerosos galardones por sus aportaciones a la ciencia."
+      }
+    ]
+  },
+  "pharmaBioche": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Acerca de la carrera",
+        "content": "La Bioquímica ofrece una formación multidisciplinaria que prepara a los estudiantes para desempeñar roles integrales en salud y diversas áreas de las ciencias farmacéuticas, como investigación de medicamentos, análisis bioquímicos y atención farmacéutica."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado en Bioquímica es un profesional altamente competente que se desempeñará en diversas áreas de las ciencias farmacéuticas, incluyendo regulación, investigación de medicamentos, análisis de productos farmacéuticos, atención farmacéutica y más."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "¿Qué es la BIOQUÍMICA y qué estudia? Ramas, importancia y ejemplos",
+        "videoUrl": "https://www.youtube.com/watch?v=lWq28BiHQec",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "¿Qué es ser Bioquímico?",
+        "videoUrl": "https://www.youtube.com/watch?v=HhacWFpmsus",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "ESTUDIAR BIOQUIMICA | SALIDAS, DIFICULTAD, CONSEJOS, ETC",
+        "videoUrl": "https://www.youtube.com/watch?v=E0lh8tSxjIg",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "La importancia de la Bioquímica",
+        "imageUrl": "https://i.ibb.co/XZn7n4p/76.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "La importancia de la Bioquímica",
+        "imageUrl": "https://i.ibb.co/HHz55wL/77.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "Conceptos básicos de la Bioquímica",
+        "imageUrl": "https://i.ibb.co/n63Qbfz/78.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "Conceptos básicos de la Bioquímica",
+        "imageUrl": "https://i.ibb.co/bNKcmp1/79.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "Día del Bioquímico Farmacéutico👩‍🔬👨‍🔬🍀",
+        "imageUrl": "https://i.ibb.co/nfYZqBV/74.png",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "title": "Datos Curiosos: ¿Sabías que ...?",
+        "imageUrl": "https://i.ibb.co/gZDWfxV/75.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 13,
+        "name": "Dra. Gertrude B. Elion",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Gertrude_Elion_1991.jpg/330px-Gertrude_Elion_1991.jpg",
+        "description": "Fue una bioquímica y farmacóloga estadounidense, que recibió en 1988 el Premio Nobel de Fisiología y Medicina por sus «descubrimientos de los principios clave sobre el desarrollo y el tratamiento de medicamentos».1​ Descubrió tratamientos para la leucemia, la malaria e infecciones urinarias."
+      },
+      {
+        "id": 14,
+        "name": "Dra. Tu Youyou",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Tu_Youyou_5012-2015.jpg/375px-Tu_Youyou_5012-2015.jpg",
+        "description": "Es una científica, médica y química farmacéutica china, conocida por descubrir la artemisinina (también conocida como dihidroartemisinina), utilizada para tratar la malaria. Por sus investigaciones en 2015 recibió el Premio Nobel en Medicina."
+      },
+      {
+        "id": 15,
+        "name": "Dra. Ada Yonath",
+        "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Yonath_Weizmann_Institute_of_Science.jpg/330px-Ada_Yonath_Weizmann_Institute_of_Science.jpg",
+        "description": "La Dra. Ada Yonath es una bioquímica israelí que recibió el Premio Nobel de Química en 2009 por su investigación en la estructura de los ribosomas, que son componentes esenciales de las células y objetivos para el desarrollo de antibióticos."
+      }
+    ]
+  }
+}

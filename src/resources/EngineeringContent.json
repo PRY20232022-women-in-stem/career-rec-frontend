@@ -1,0 +1,510 @@
+{
+  "biomedic": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Acerca de la carrera",
+        "content": "La Ingeniería Biomédica combina la medicina y la biología con la ingeniería para crear soluciones que mejoran la atención médica y la salud de las personas."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado en Ingeniería Biomédica resuelve problemas médicos y biológicos con tecnología ética, colabora en equipos multidisciplinarios y realiza investigaciones autónomas para una carrera en investigación."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "¿Qué es la Ingeniería Biomédica?",
+        "videoUrl": "https://www.youtube.com/watch?v=z6hc1VZm2Kw",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Ingeniería biomédica. Qué es, campo laboral y mi experiencia",
+        "videoUrl": "https://www.youtube.com/watch?v=3LovdT0-Poo",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "Estudiar Ingeniería Biomédica 🦾 50 VERDADES DE ESTUDIAR ING BIOMÉDICA",
+        "videoUrl": "https://www.youtube.com/watch?v=axA7l8uf0LQ",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "¿Qué es la Ingeniería Biomédica?",
+        "imageUrl": "https://i.ibb.co/dkKgtCF/1.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Objetivos de la Ingeniería Biomédica",
+        "imageUrl": "https://i.ibb.co/yRQkHhn/2.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "¿En qué consiste la Ingeniería Biomédica?",
+        "imageUrl": "https://i.ibb.co/mqSD27g/3.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "¿Qué cualidades tiene un estudiante de Ingeniería Biomédica?",
+        "imageUrl": "https://i.ibb.co/92255YB/4.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "Día Mundial de la ingeniería biomédica",
+        "imageUrl": "https://i.ibb.co/ydkkm02/5.png",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "title": "Datos Curiosos: Posibles avances en la Ingeniería Biomédica",
+        "imageUrl": "https://peru21.pe/resizer/Vq6UwR2-zBDi9yrhXoalaPlqUJs=/620x0/smart/filters:format(jpeg):quality(75)/arc-anglerfish-arc2-prod-elcomercio.s3.amazonaws.com/public/4UCYMJJ7IRDCLJPWEEOYXMIPEE.jpg",
+        "description": ""
+      },
+      {
+        "id": 7,
+        "title": "Ingeniería Biomédica y el cuerpo humano",
+        "imageUrl": "https://i.ibb.co/4TxDshp/6.png",
+        "description": ""
+      },
+      {
+        "id": 8,
+        "title": "Tipos de prótesis: Pasivas",
+        "imageUrl": "https://i.ibb.co/sHrMB6J/7.png",
+        "description": ""
+      },
+      {
+        "id": 9,
+        "title": "Tipos de prótesis: Mecánicas",
+        "imageUrl": "https://i.ibb.co/n1Hz3tz/8.png",
+        "description": ""
+      },
+      {
+        "id": 10,
+        "title": "Tipos de prótesis: Neumáticas",
+        "imageUrl": "https://i.ibb.co/YWqfGHB/9.png",
+        "description": ""
+      },
+      {
+        "id": 11,
+        "title": "Tipos de prótesis: Eléctricas",
+        "imageUrl": "https://i.ibb.co/GkL0HL7/10.png",
+        "description": ""
+      },
+      {
+        "id": 12,
+        "title": "Tipos de prótesis: Bioeléctricas",
+        "imageUrl": "https://i.ibb.co/Bfczcy1/11.png",
+        "description": ""
+      },
+      {
+        "id": 13,
+        "title": "Tipos de prótesis: Híbridas",
+        "imageUrl": "https://i.ibb.co/QYk6RQm/12.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "María Camila Lancheros Vega",
+        "photo": "https://i.ibb.co/gzrbc2Z/biomedica.jpg",
+        "description": "Es una ingeniera biomédica colombiana que ha sido reconocida por su trabajo en el campo de la ingeniería biomédica. En 2023, fue entrevistada por la Universidad Nacional de Colombia y habló sobre su vida y sus investigaciones en el extranjero."
+      },
+      {
+        "id": 2,
+        "name": "Jennifer Elisseeff",
+        "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCc-oa4pCj6s9-fz_7xj74ieSUyzwgOog_9isjeBkNptme_PCoPDck5emFbZyIdKp9p2Y&usqp=CAU",
+        "description": "Es profesora adjunta del departamento de Ingeniería Biomédica de la Universidad John Hopkins, y sus colaboradores han desarrollado un método inyectable para hacer crecer cartílago en ratones. El equipo inserta una mezcla de Polímeros, células y estimuladores de crecimiento por debajo de la piel del lomo de ratones."
+      },
+      {
+        "id": 3,
+        "name": "Joaquina Rubio",
+        "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnH7KosAZpW2soCqI_B9xgkh6lIH1ER3jqfjudFxtbbJbVRQGG7C8QYmxZJFAdqtuSqc8&usqp=CAU",
+        "description": "La primera mujer titulada de Ingeniería Biomédica PUCP - UPCH. La actual responsable de proyectos de tejidos y cultivo celular en la empresa donde labora, nos narra su inspiradora historia y nos deja una enseñanza de esfuerzo y dedicación en el mundo STEM."
+      }
+    ]
+  },
+  "mining": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Acerca de la carrera",
+        "content": "Esta carrera forma ingenieros capaces de gestionar eficazmente la operación extractiva, liderando equipos y priorizando la sostenibilidad, la responsabilidad social y la seguridad en la industria minera."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado en Ingeniería Biomédica puede gestionar recursos y liderar en la industria minera, incluyendo roles de empresario y en diferentes áreas de la industria."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "Como es estudiar Ingenieria de Minas ? Resumen de Universidad",
+        "videoUrl": "https://www.youtube.com/watch?v=f7iTAx0AFsg",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "¿Qué hace un ingeniero de minas? ¿Qué es la ingeniería de minas?",
+        "videoUrl": "https://www.youtube.com/watch?v=U_iRJ7DLuxk",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "7 Razones Para ESTUDIAR Ingeniería En Minas y Metalurgia 🚀😎",
+        "videoUrl": "https://www.youtube.com/watch?v=iW2gDcKei2Y",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "Ingeniería En Minas",
+        "imageUrl": "https://i.ibb.co/qB2HHkr/13.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Dato Curioso: Campo Laboral",
+        "imageUrl": "https://i.ibb.co/vDMNm74/14.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "¡Feliz Día del Ingeniero de Minas!",
+        "imageUrl": "https://i.ibb.co/8xFtzV5/15.png",
+        "description": "El 14 de enero reconocemos a todos los ingenieros e ingenieras de minas del Perú por su admirable labor."
+      },
+      {
+        "id": 4,
+        "title": "¿Sabías qué? 💰",
+        "imageUrl": "https://i.ibb.co/2sD6y4Z/17.png",
+        "description": "A nivel mundial🌎 y latinoamericano, el Perú se ubica entre los primeros productores📈 de diversos metales (cobre, oro, plata, plomo, zinc, hierro, estaño, molibdeno, entre otros), lo cual es el reflejo de la abundancia de sus recursos y la capacidad de producción de la actividad minera peruana👷‍♂️; así como de la estabilidad de sus políticas económicas."
+      },
+      {
+        "id": 5,
+        "title": "¿Sabías qué? 💰",
+        "imageUrl": "https://i.ibb.co/sQJGFqZ/16.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Rosa María Rojas",
+        "photo": "https://d2bqn2kyidxvh4.cloudfront.net/wp-content/uploads/2020/11/201804698-rojas-rosa-728_46211211512_o.jpg",
+        "description": "Egresada de la especialidad de Ingeniería de Minas en la PUCP. Su aporte para que la industria minera sea más inclusiva y sostenible, Rosa María Rojas fue elegida por la organización “Women in Mining UK” como una de las “100 mujeres inspiradoras de la minería global”, convirtiéndose en la primera ingeniera peruana en recibir este reconocimiento."
+      },
+      {
+        "id": 2,
+        "name": "Delia Tasaico del Pino",
+        "photo": "https://imgmedia.larepublica.pe/640x360/larepublica/migration/images/6KSDSPQTIVAOLNG3CIMPHEJ7ZE.webp",
+        "description": "Es la primera mujer que se graduó como ingeniera de minas en el país. Le sorprendió verse entre los finalistas para el concurso, que se le reconozca como pionera en un ámbito históricamente masculino, y también que su nombre le haya ganado al de Santa Rosa de Lima."
+      },
+      {
+        "id": 3,
+        "name": "Carmen Schwarze",
+        "photo": "https://nuevamineria01.akamaized.net/revista/wp-content/uploads/2015/04/perfil_carmen_schwarze_001-1024x640.jpg",
+        "description": "Se convirtió en la primera mujer egresada y titulada de Ingeniería en Minas de Chile y Latinoamérica. Fue la mejor de su generación y obtuvo el premio “Juan Brüggen” que entrega anualmente el Instituto de Ingenieros de Minasal al estudiante que se destaque en cada promoción."
+      }
+    ]
+  },
+  "enviromental": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Acerca de la carrera",
+        "content": "Al estudiar esta carrera, te convertirás en una experta en la gestión ambiental, aprendiendo a prevenir y reducir impactos ambientales, tomar decisiones éticas y diseñar estrategias sostenibles para abordar problemas ambientales"
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado de Ingeniería Ambiental es capaz de evaluar impactos ambientales, promover prácticas sostenibles, diseñar materiales amigables con el medio ambiente y utilizar herramientas de simulación en procesos ambientales."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "Qué es la ingeniería ambiental 👷🏻‍♀👷🏻‍♂",
+        "videoUrl": "https://www.youtube.com/watch?v=A_9beJsLvyw",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "¿Qué debes saber antes de estudiar Ingeniería Ambiental?",
+        "videoUrl": "https://www.youtube.com/watch?v=HtJnX_9x9oo",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "8 Razones Para Estudiar INGENIERÍA AMBIENTAL 👷‍♂️",
+        "videoUrl": "https://www.youtube.com/watch?v=2xJ4wku0df4",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "¿Sabes cuales son las cualidades de los ingenieros ambientales? ",
+        "imageUrl": "https://i.ibb.co/z48rMRz/18.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "¿En qué trabaja un ingeniero ambiental?",
+        "imageUrl": "https://i.ibb.co/B4G1xpV/19.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "Día del Ingenierio Ambiental",
+        "imageUrl": "https://i.ibb.co/02LmbBr/20.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "¿Sabías que...?",
+        "imageUrl": "https://i.ibb.co/mhyx5P7/21.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "¿Sabías que...?",
+        "imageUrl": "https://i.ibb.co/z2xqhD1/22.png",
+        "description": "Datos curiosos sobre el medio ambiente."
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Maria Paula Barral",
+        "photo": "https://www.fontagro.org/new/uploads/investigadores/Captura_de_Pantalla_2021-09-18_a_la(s)_17_28_57.png",
+        "description": "Ingeniera Ambiental, graduada de la Universidad FASTA de Mar del Plata en el año 2009. Doctora en Ciencias Agrarias egresada de la Facultad de Ciencias Agrarias (Universidad Nacional de Mar del Plata) en el año 2015. Realizó su tesis de grado en el grupo de Recursos Naturales y Gestión Ambiental del INTA Balcarce y su tesis de doctorado, con una beca de CONICET, en el mismo grupo. En 2015 ganó una beca de formación de INTA donde continuó los trabajos que venía realizando desde su doctorado. Desde principios de 2017 se desempeña como profesional de INTA. "
+      },
+      {
+        "id": 2,
+        "name": "Ellen Henrietta Swallow Richards",
+        "photo": "https://mujeresconciencia.com/app/uploads/2014/09/esr2.jpg",
+        "description": "Fue una pionera de la ingeniería ambiental y acuñó el concepto de higiene ambiental, base de la ecología moderna, desarrollando métodos de análisis que se siguen utilizando en la actualidad. En 1873 se convirtió en la primera mujer en ser admitida por el MIT (Massachusetts Institute of Technology) para cursar los estudios de química. Aunque fue la primera mujer en ser admitida por una universidad norteamericana para estudiar ciencias, el MIT no le permitió llegar a doctorarse porque los profesores no querían que el primer doctorado de química fuese para una mujer. Durante su trayectoria investigó sobre la contaminación del agua y diseñó sistemas de seguros para el aprovisionamiento."
+      },
+      {
+        "id": 3,
+        "name": "María Elena Huertas",
+        "photo": "https://mgi-iki.com/wp-content/uploads/2021/03/Maria-Elena-Huertas-Bolanos-768x768.jpeg",
+        "description": "Ingenieria Ambiental dedicada al desarrollo de proyetos enfocados en temas de calidad de aire, emsiones y energía. Su trabajo se ha centrado en la evaluación y desarrollo de metodologías y aplicaciones."
+      }
+    ]
+  },
+  "industrial": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Perfil de ingresante",
+        "content": "Los estudiantes de Ingeniería Industrial deben ser fuertes en matemáticas y ciencias, comunicarse bien, estar interesados en innovación y tecnología, y valorar la responsabilidad social y ambiental."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado es capaz de diseñar, implementar y mejorar sistemas integrados, basándose en sólidos fundamentos matemáticos, científicos y éticos, y utilizando herramientas modernas, aprendizaje constante y una visión global para contribuir al desarrollo del país."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "¿Qué es la ingeniería industrial?",
+        "videoUrl": "https://www.youtube.com/watch?v=HenKqyL78tE",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "50 VERDADES SOBRE ESTUDIAR INGENIERÍA INDUSTRIAL 👷🏻‍♀👷🏻‍♂⚠️",
+        "videoUrl": "https://www.youtube.com/watch?v=tdQP4loAoAc",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "10 Razones De Porque Estudiar La Ingeniería Industrial 👷🏻‍♀👷🏻‍♂",
+        "videoUrl": "https://www.youtube.com/watch?v=c-H3elt0V_o",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "Objetivos y principales áreas",
+        "imageUrl": "https://i.ibb.co/KDJ8wJK/23.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "Los alumnos de ingeniería industrial ...",
+        "imageUrl": "https://i.ibb.co/vXrCTq8/24.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "Mitos sobre la Ingeniería Industrial",
+        "imageUrl": "https://i.ibb.co/nRLJ3XV/25.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/1QmS3zL/26.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/f0CCc0x/27.png",
+        "description": ""
+      },
+      {
+        "id": 6,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/xh0ZbFK/28.png",
+        "description": ""
+      },
+      {
+        "id": 7,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/7kfDDP4/29.png",
+        "description": "¡Descubre la verdad detrás de la Ingeniería Industrial!"
+      },
+      {
+        "id": 8,
+        "title": "Datos curiosos: 2 herramientas de un ingeniero industrial",
+        "imageUrl": "https://i.ibb.co/gSCXg11/30.png",
+        "description": "Estas herramientas harán más sencillo tu trabajo.😉"
+      },
+      {
+        "id": 9,
+        "title": "Datos curiosos: ¿Qué es un KPI?",
+        "imageUrl": "https://i.ibb.co/nggR9qH/31.png",
+        "description": ""
+      },
+      {
+        "id": 10,
+        "title": "Datos curiosos: ¿Qué características debe tener un KPI?",
+        "imageUrl": "https://i.ibb.co/S0RHPY0/32.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Odeyda Alcántara Reyes",
+        "photo": "https://scontent.flim2-1.fna.fbcdn.net/v/t1.6435-9/200776960_4049408458473904_4502896270915011309_n.jpg?stp=cp0_dst-jpg_e15_q65_s403x403&_nc_cat=105&ccb=1-7&_nc_sid=512d91&_nc_ohc=cYTGCVxr5SQAX_VYBT2&_nc_ht=scontent.flim2-1.fna&oh=00_AfCdiTC3EMhnyf4k1etRslrEWI2vOhHNpeFjE__PrW0ujw&oe=6552D36E",
+        "description": "Ingeniera Industrial de la Universidad Autónoma de Santo Domingo, desarrolla su trabajo en el departamento de Medio Ambiente en el área de manejo de residuos y reciclaje. Su labor se basa en asegurar la buena gestión y manejo de los residuos peligrosos y no peligrosos, generados en los diversos proyectos para evitar la contaminación y posible impacto al medio ambiente. "
+      },
+      {
+        "id": 2,
+        "name": "Carolina García Calle",
+        "photo": "https://fi.udec.cl/wp-content/uploads/2019/10/Carolina-2-e1571244210898.jpg",
+        "description": "Ingeniera Industrial. Magister en Administración económica y financiera. En el 2015 ocupó el cargo de Jefe Departamento de producción. Del 2017 al 2023, ocupó el cargo Coordinadora Administrativa del Departamento de poyectos. Actualmente fue ascendida a Directora de Proyectos."
+      },
+      {
+        "id": 3,
+        "name": "Meredith Westafer",
+        "photo": "https://assets.rbl.ms/25588071/origin.jpg",
+        "description": "Ingeniera industrial en Tesla, esta profesional coordina el diseño y la maquetación de la Gigafábrica de la compañía, ubicada en Nevada. Su papel ha sido determinante en el desarrollo innovador de un sistema de automatización en la entrega de material. Esta infraestructura emplea una flota de robots móviles autónomos para llevar mercancías desde y hacia la línea de producción."
+      }
+    ]
+  },
+  "civil": {
+    "information": [
+      {
+        "id": 1,
+        "title": "Perfil de ingresante",
+        "content": "Se espera que los estudiantes de Ingeniería Civil tengan habilidades analíticas, cuantitativas y un interés en la física, construcción, diseño e innovación, además de la capacidad para trabajar en equipo en proyectos de ingeniería civil."
+      },
+      {
+        "id": 2,
+        "title": "Perfil del Graduado",
+        "content": "El graduado en Ingeniería Civil está capacitado para planificar y ejecutar obras civiles, con sólida formación en ciencia y tecnología, compromiso ético, respeto al medio ambiente, y disposición para el aprendizaje constante, contribuyendo al desarrollo del país."
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "title": "En qué consiste la INGENIERÍA CIVIL ✅ Ramas y especialidades 👷‍♂️",
+        "videoUrl": "https://www.youtube.com/watch?v=yxJz1gJH5PM",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "12 TRABAJOS que puedes CONSEGUIR siendo INGENIERO CIVIL",
+        "videoUrl": "https://www.youtube.com/watch?v=Ldtj9C9BaWk",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "ESTUDIAR INGENIERÍA CIVIL 🏗 50 VERDADES DE ESTUDIAR ING CIVIL",
+        "videoUrl": "https://www.youtube.com/watch?v=615csifQMwk",
+        "description": ""
+      }
+    ],
+    "photos": [
+      {
+        "id": 1,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/yp5b30D/33.png",
+        "description": ""
+      },
+      {
+        "id": 2,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/yY2pKC1/34.png",
+        "description": ""
+      },
+      {
+        "id": 3,
+        "title": "",
+        "imageUrl": "https://i.ibb.co/5xN6Jq1/35.png",
+        "description": ""
+      },
+      {
+        "id": 4,
+        "title": "Día del Ingeniero Civil",
+        "imageUrl": "https://i.ibb.co/FDP9tYq/36.png",
+        "description": ""
+      },
+      {
+        "id": 5,
+        "title": "Datos curiosos: Acerca de la Ingeniería Civil",
+        "imageUrl": "https://i.ibb.co/cDY99ZW/37.png",
+        "description": ""
+      }
+    ],
+    "women": [
+      {
+        "id": 1,
+        "name": "Dra. Emily Warren Roebling",
+        "photo": "https://mujeresconciencia.com/app/uploads/2016/09/eroebling.jpg",
+        "description": "Fue una ingeniera civil estadounidense conocida por su contribución al puente de Brooklyn en Nueva York. Desempeñó un papel fundamental en la supervisión y la finalización de la construcción del puente después de que su esposo, el ingeniero Washington Roebling, quedara incapacitado."
+      },
+      {
+        "id": 2,
+        "name": "Amy Patrick",
+        "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcHU2rkfGuz6GAX43cooZpkxqn6T0BOBgwwSooYp83KqrPm0KP8Duky7F2lcpjgjoOGMY&usqp=CAU",
+        "description": "Es una ingeniera civil y experta en la construcción de muros demostró que, de manera estructural, es inviable la construcción del muro de Trump, con el que se pretende separar a Estados Unidos de México. Amy se ha hecho popular a partir de una actualización en su muro de Facebook. Ingeniera civil de profesión, y con maestría en ingeniería estructural, esta avalada experta se opone a la promesa de Trump dando argumentos profesionales sobre por qué es una mala idea."
+      },
+      {
+        "id": 3,
+        "name": "María del Carmen de Andrés Conde",
+        "photo": "https://pbs.twimg.com/profile_images/1245320579177156610/fjdt_XX__400x400.jpg",
+        "description": "Carmen de Andrés Conde se matriculó en la Escuela Técnica Superior de Ingenieros de Caminos, Canales y Puertos de la Universidad Politécnica de Madrid en el curso 1968/69, pese a no ser la única mujer que en ese curso entró a formar parte del alumnado de la escuela, sí se convirtió, cuatro años después, en la primera mujer titulada Ingeniero Civil, en solo cuatro años y quedando la decimoquinta de su promoción. En el año 2009 el Colegio de Ingenieros de Caminos, Canales y Puertos la distinguió otorgándole la Medalla de Honor. En 2021 fue la primera mujer en recibir el Premio Nacional de Ingeniería Civil."
+      }
+    ]
+  }
+}
